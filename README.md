@@ -1,6 +1,6 @@
-# SP-28 Blue: StreamPulse project website
+# SP-28: StreamPulse project website
 
-Public website for **SP-28 Blue, StreamPulse: Twitch API Creator Tool & Broadcast Overlay Suite**
+Public website for **SP-28, StreamPulse: Twitch API Creator Tool & Broadcast Overlay Suite**
 (CS 4850 Senior Project, Section 01, Fall 2026, Kennesaw State University).
 
 Live site: https://sp-28-twitch-api.github.io/
@@ -20,7 +20,7 @@ Source code: https://github.com/SP-28-Twitch-API/sp28-twitch-core
 ## Updating the site
 
 - **Add a document:** upload the PDF to `docs/` with the name already used in `index.html`
-  (for example `SP-28-Blue-StreamPulse-FinalReport.pdf`), then turn its "Coming soon" row into a link.
+  (for example `SP-28-StreamPulse-FinalReport.pdf`), then turn its "Coming soon" row into a link.
   The comments in `index.html` show which line to change.
 - **Add the presentation video:** replace the `<a class="video is-pending" ...>` line with the YouTube link,
   as described in the comment above it.

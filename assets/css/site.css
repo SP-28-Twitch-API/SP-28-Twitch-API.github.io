@@ -1,4 +1,4 @@
-/* SP-28 Blue: StreamPulse project site
+/* SP-28: StreamPulse project site
    The page is laid out like an OBS scene on its transparent canvas:
    the presentation video is the main source, the title arrives as a lower third,
    documents sit in a sources dock, and the team appears as webcam sources.
@@ -34,11 +34,10 @@
   --check-b: #f8fafd;
   --ink: #0f2142;       /* navy text */
   --ink-soft: #4a5a77;
-  --blue: #1e5eff;      /* project color: Blue */
-  --blue-deep: #0a3ab5;
+  --accent: #1e5eff;    /* main accent */
+  --accent-deep: #0a3ab5;
   --paper: #ffffff;
   --line: #d4dcea;
-  --signal: #e4364a;    /* only the status dot */
 
   --display: "Archivo Black", "Arial Black", Impact, sans-serif;
   --text: "Fira Sans", "Segoe UI", system-ui, sans-serif;
@@ -71,7 +70,7 @@ a { color: inherit; }
 img { display: block; max-width: 100%; }
 
 :focus-visible {
-  outline: 3px solid var(--blue);
+  outline: 3px solid var(--accent);
   outline-offset: 2px;
   border-radius: 6px;
 }
@@ -115,7 +114,7 @@ img { display: block; max-width: 100%; }
   letter-spacing: 0.01em;
 }
 .brand-mark { width: 30px; height: 30px; flex: none; }
-.brand-mark rect { fill: var(--blue); }
+.brand-mark rect { fill: var(--accent); }
 .brand-mark path {
   fill: none;
   stroke: var(--paper);
@@ -202,7 +201,7 @@ img { display: block; max-width: 100%; }
   height: 64px;
   padding: 18px 16px 18px 20px;
   border-radius: 50%;
-  background: var(--blue);
+  background: var(--accent);
   fill: var(--paper);
   box-shadow: 0 0 0 6px rgb(30 94 255 / 0.28);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -239,19 +238,11 @@ img { display: block; max-width: 100%; }
   clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
 }
 .project-id .id { font: 400 1rem/1 var(--display); letter-spacing: 0.02em; white-space: nowrap; }
-.color-chip { display: inline-flex; align-items: center; gap: 6px; font-size: 0.9rem; }
-.swatch {
-  width: 12px;
-  height: 12px;
-  border-radius: 3px;
-  background: var(--blue);
-  box-shadow: 0 0 0 2px rgb(255 255 255 / 0.85);
-}
 
 #project-title { display: grid; justify-items: start; }
 .title {
   padding: 6px 34px 4px 20px;
-  background: var(--blue);
+  background: var(--accent);
   color: var(--paper);
   font: 400 clamp(2rem, 4.4vw, 3.6rem)/1.05 var(--display);
   letter-spacing: -0.01em;
@@ -320,11 +311,11 @@ img { display: block; max-width: 100%; }
 .source .meta { font-size: 0.82rem; color: var(--ink-soft); white-space: nowrap; }
 .eye,
 .gh { width: 20px; height: 20px; }
-.eye { fill: none; stroke: var(--blue); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.eye { fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .gh { fill: var(--ink); }
 
 a.source:hover { background: #edf3ff; }
-a.source:hover .name { color: var(--blue-deep); text-decoration: underline; text-underline-offset: 3px; }
+a.source:hover .name { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 3px; }
 
 .is-pending .source { color: #7a879e; }
 .is-pending .eye { stroke: #9aa6ba; }
@@ -332,7 +323,7 @@ a.source:hover .name { color: var(--blue-deep); text-decoration: underline; text
 
 .sources li + li { border-top: 1px solid #eef2f8; }
 
-/* team: three webcam sources and the project status */
+/* team: three webcam sources */
 .team {
   grid-area: team;
   display: flex;
@@ -352,7 +343,7 @@ a.source:hover .name { color: var(--blue-deep); text-decoration: underline; text
   border-radius: 12px;
   overflow: hidden;
   background: var(--ink);
-  box-shadow: 0 0 0 3px var(--paper), 0 0 0 5px var(--blue);
+  box-shadow: 0 0 0 3px var(--paper), 0 0 0 5px var(--accent);
 }
 .initials {
   position: absolute;
@@ -370,23 +361,6 @@ a.source:hover .name { color: var(--blue-deep); text-decoration: underline; text
 .person { display: grid; line-height: 1.25; }
 .person strong { font-weight: 600; }
 .person span { font-size: 0.88rem; color: var(--ink-soft); }
-
-.project-id .status {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding-left: 12px;
-  border-left: 1px solid rgb(255 255 255 / 0.3);
-  font-size: 0.88rem;
-  font-weight: 500;
-}
-.live-dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--signal);
-  box-shadow: 0 0 0 3px rgb(228 54 74 / 0.3);
-}
 
 /* ---------- shorter laptop screens: tighten so nothing needs scrolling ---------- */
 
@@ -427,8 +401,6 @@ a.source:hover .name { color: var(--blue-deep); text-decoration: underline; text
   .video-cta { transform: translate(-50%, -50%); }
   .video-note { display: none; }
   .lower-third { position: relative; bottom: auto; margin-top: -18px; }
-  .project-id { flex-wrap: wrap; row-gap: 4px; }
-  .project-id .status { border-left: 0; padding-left: 0; }
   .team { flex-direction: column; align-items: flex-start; }
 }
 
