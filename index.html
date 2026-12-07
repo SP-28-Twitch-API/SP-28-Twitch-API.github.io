@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SP-28 Blue: StreamPulse, Twitch API Creator Tool &amp; Broadcast Overlay Suite</title>
+  <meta name="description" content="SP-28 Blue, CS 4850 Senior Project, Fall 2026, Kennesaw State University. StreamPulse is a Twitch creator dashboard and OBS overlay suite. Project documents, source code and the final presentation video.">
+  <meta name="theme-color" content="#1E5EFF">
+  <meta property="og:title" content="SP-28 Blue: StreamPulse">
+  <meta property="og:description" content="Twitch API Creator Tool & Broadcast Overlay Suite. CS 4850 Senior Project, Fall 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/poster.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-black.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#documents">Skip to project documents</a>
+
+  <header class="topbar">
+    <p class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M5 17h6l3-8 4 15 3-9 2 2h4"/></svg>
+      <span>StreamPulse</span>
+    </p>
+    <p class="course">
+      <span>CS 4850 Senior Project, Section 01</span>
+      <span>Fall 2026, Kennesaw State University</span>
+      <span>Professor Sharon Perry</span>
+    </p>
+  </header>
+
+  <main class="stage">
+    <!-- the "scene": final presentation video with the project title as a broadcast lower third -->
+    <section class="scene" aria-labelledby="project-title">
+
+      <!-- VIDEO: when the YouTube link is ready, replace the next line with
+           <a class="video" href="https://youtu.be/YOUR-VIDEO-ID" target="_blank" rel="noopener"> -->
+      <a class="video is-pending" aria-disabled="true">
+        <img src="assets/img/poster.jpg" alt="" width="960" height="540">
+        <span class="video-cta">
+          <svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+          <span class="video-text">
+            <strong>Final presentation video</strong>
+            <span class="video-note">Narrated walkthrough of our development approach and a live demo. Coming soon on YouTube.</span>
+          </span>
+        </span>
+      </a>
+
+      <div class="lower-third">
+        <p class="project-id">
+          <span class="id">SP-28</span>
+          <span class="color-chip"><span class="swatch" aria-hidden="true"></span>Blue</span>
+          <span class="status"><span class="live-dot" aria-hidden="true"></span>100% complete and working as designed</span>
+        </p>
+        <h1 id="project-title">
+          <span class="title">StreamPulse</span>
+          <span class="subtitle">Twitch API Creator Tool &amp; Broadcast Overlay Suite</span>
+        </h1>
+      </div>
+    </section>
+
+    <!-- the "sources" dock: every project document as a PDF, plus the code -->
+    <nav class="dock" id="documents" aria-label="Project documents and code">
+      <h2>Project documents</h2>
+      <p class="dock-hint">Each one opens as a PDF in a new tab.</p>
+
+      <ul class="sources">
+        <!-- FINAL REPORT: when ready, replace this <li> with an available one like the SRS below,
+             href="docs/SP-28-Blue-StreamPulse-FinalReport.pdf" -->
+        <li class="is-pending">
+          <span class="source">
+            <svg class="eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-2.9 3.4M6.5 7.6A17 17 0 0 0 3 12s4 6 9 6a9 9 0 0 0 4.2-1"/></svg>
+            <span class="name">Final Report</span>
+            <span class="meta">Coming soon</span>
+          </span>
+        </li>
+        <!-- SLIDES: when ready, href="docs/SP-28-Blue-StreamPulse-PresentationSlides.pdf" -->
+        <li class="is-pending">
+          <span class="source">
+            <svg class="eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-2.9 3.4M6.5 7.6A17 17 0 0 0 3 12s4 6 9 6a9 9 0 0 0 4.2-1"/></svg>
+            <span class="name">Final Presentation Slides</span>
+            <span class="meta">Coming soon</span>
+          </span>
+        </li>
+        <li>
+          <a class="source" href="docs/SP-28-Blue-StreamPulse-SRS.pdf" target="_blank" rel="noopener">
+            <svg class="eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s4-6 9-6 9 6 9 6-4 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            <span class="name">Software Requirements Specification</span>
+            <span class="meta">SRS, 9 pages</span>
+          </a>
+        </li>
+        <li>
+          <a class="source" href="docs/SP-28-Blue-StreamPulse-SDD.pdf" target="_blank" rel="noopener">
+            <svg class="eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s4-6 9-6 9 6 9 6-4 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            <span class="name">Software Design Document</span>
+            <span class="meta">SDD, 20 pages</span>
+          </a>
+        </li>
+        <li>
+          <a class="source" href="docs/SP-28-Blue-StreamPulse-DevelopmentDocument.pdf" target="_blank" rel="noopener">
+            <svg class="eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s4-6 9-6 9 6 9 6-4 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            <span class="name">Project Development Document</span>
+            <span class="meta">15 pages</span>
+          </a>
+        </li>
+        <li>
+          <a class="source" href="docs/SP-28-Blue-StreamPulse-TestPlanReport.pdf" target="_blank" rel="noopener">
+            <svg class="eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s4-6 9-6 9 6 9 6-4 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            <span class="name">Software Test Plan and Test Report</span>
+            <span class="meta">STP and STR, 9 pages</span>
+          </a>
+        </li>
+        <li>
+          <a class="source" href="docs/SP-28-Blue-StreamPulse-ProjectPlan.pdf" target="_blank" rel="noopener">
+            <svg class="eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s4-6 9-6 9 6 9 6-4 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.6"/></svg>
+            <span class="name">Project Plan</span>
+            <span class="meta">4 pages</span>
+          </a>
+        </li>
+        <!-- GANTT: when ready, href="docs/SP-28-Blue-StreamPulse-GanttChart.pdf" -->
+        <li class="is-pending">
+          <span class="source">
+            <svg class="eye" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-2.9 3.4M6.5 7.6A17 17 0 0 0 3 12s4 6 9 6a9 9 0 0 0 4.2-1"/></svg>
+            <span class="name">Work Estimate and Gantt Chart</span>
+            <span class="meta">Coming soon</span>
+          </span>
+        </li>
+      </ul>
+
+      <p class="about">
+        StreamPulse links to a streamer's Twitch account and brings their channel stats, live events and chat into one dashboard.
+        When viewers follow, subscribe, cheer or redeem rewards, it plays an alert on stream through an OBS browser source.
+      </p>
+
+      <h2 class="code-heading">Source code</h2>
+      <ul class="sources code">
+        <li>
+          <a class="source" href="https://github.com/SP-28-Twitch-API/sp28-twitch-core" target="_blank" rel="noopener">
+            <svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.5 7.5 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.8-3.6 4 .3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 0z"/></svg>
+            <span class="name">sp28-twitch-core</span>
+            <span class="meta">Repository</span>
+          </a>
+        </li>
+        <li>
+          <a class="source" href="https://github.com/SP-28-Twitch-API" target="_blank" rel="noopener">
+            <svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.5 7.5 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.8-3.6 4 .3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 0z"/></svg>
+            <span class="name">SP-28-Twitch-API</span>
+            <span class="meta">GitHub organization</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- the team as webcam sources. Photos load automatically from images/team/emir.jpg, kavi.jpg, jonah.jpg;
+         until a photo is uploaded, the initials show instead. -->
+    <section class="team" aria-labelledby="team-heading">
+      <h2 id="team-heading" class="visually-hidden">Team</h2>
+      <ul class="cams">
+        <li class="cam">
+          <span class="cam-frame" role="img" aria-label="Photo of Emir Bosnjak"><span class="initials" aria-hidden="true">EB</span><span class="photo" style="background-image: url('images/team/emir.jpg')"></span></span>
+          <span class="person"><strong>Emir Bosnjak</strong><span>Team Lead and Developer</span></span>
+        </li>
+        <li class="cam">
+          <span class="cam-frame" role="img" aria-label="Photo of Kavi Sharma"><span class="initials" aria-hidden="true">KS</span><span class="photo" style="background-image: url('images/team/kavi.jpg')"></span></span>
+          <span class="person"><strong>Kavi Sharma</strong><span>Developer</span></span>
+        </li>
+        <li class="cam">
+          <span class="cam-frame" role="img" aria-label="Photo of Jonah Gardin"><span class="initials" aria-hidden="true">JG</span><span class="photo" style="background-image: url('images/team/jonah.jpg')"></span></span>
+          <span class="person"><strong>Jonah Gardin</strong><span>Quality Assurance</span></span>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
